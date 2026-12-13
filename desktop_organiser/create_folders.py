@@ -81,7 +81,7 @@ def create_date_folders(base_directory: str, subfolder_directory: str) -> None:
                     )
                 ).strftime("%Y%m")
                 for file in Path(base_directory).glob("*")
-                if file.is_file() and file.suffix == f".{extension.lower()}"
+                if file.is_file() and file.suffix.lower() == f".{extension.lower()}"
             }
         )
         for date_folder in date_folder_name_list:
